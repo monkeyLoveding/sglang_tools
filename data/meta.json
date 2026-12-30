@@ -1,1 +1,1 @@
-{"updated_at":"2026-12-30T17:14:12.807640+00:00","repo":"sgl-project/sglang","workflow":"nightly-test-npu.yml","window_days":30,"generated_by":"collector/collect.py","counts":{"runs":31,"jobs":974,"cases":386},"months":["2026-12"],"date_range":{"from":"2026-12-01","to":"2026-12-31"}}
+{"updated_at":"2026-12-30T23:53:59.517053+00:00","repo":"sgl-project/sglang","workflow":"nightly-test-npu.yml","window_days":30,"generated_by":"collector/collect.py","counts":{"runs":31,"jobs":986,"cases":398},"months":["2026-12"],"date_range":{"from":"2026-12-01","to":"2026-12-31"}}
